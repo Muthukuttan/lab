@@ -1,0 +1,55 @@
+pointer
+structure
+recurcsion
+storage class
+string
+all super50 question
+-------------------------------------------------------------
+excercise question -- c im depth
+3-->10
+4-->25
+5-->62
+6-->60
+7-->28
+8-->50
+9-->33
+10->55
+11->23
+12->14
+13->22
+14->47
+15->19
+-------------------------------------------------------------
+obj
+pointer 100
+string 200
+storage class 100
+recursion 30
+storage class 200
+-------------------------------------------------------------
+super 50
+--------
+advanced pointer
+array
+control statement
+c operator
+function and rcursive function
+looop question
+pointer
+string
+-------------------------------------------------------------
+1<->4 1day--> 45 pages 80 question(including c operator super 50)
+5&6 2nd day--> 75 pages 122 question
+7&8 3rd day --> 62 pages  78 question
+9&10 4th day--> 80 pages 88 question
+11<->13 5th day--> 90 pages 59 question
+datastructure <-> 6th day  
+daily plan
+-------------------------------------
+4 to 7 revesion-->c++ and arm study
+8 to 12 --> c textbook complete
+1 to 4 --> arm lab and project alternative days
+8 to 10 pajama
+arm project one sleepless night
+
+

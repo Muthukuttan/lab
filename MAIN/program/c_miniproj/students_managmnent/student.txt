@@ -1,0 +1,10 @@
+1  amal  34.55 
+2  muthukuttan  37.66 
+4  amulya  56.88 
+5  anuvarna  69.77 
+6  shimila  56.88 
+7  sanila  65.88 
+8  amal  47.99 
+9  thomas  58.77 
+10  leven  58.88 
+11  reenu  58.99 
